@@ -60,8 +60,8 @@ The system transforms unstructured resume data into structured intelligence, sig
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/your-username/ai-resume-matcher.git
-cd ai-resume-matcher
+git clone https://github.com/girigoud630-debug/ResumeMatch_AI_LLM_Powered_ATS_Engine.git
+cd ai_resume_matcher_ats_engine
   
 ---
 
